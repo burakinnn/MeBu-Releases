@@ -10,7 +10,6 @@ MeBu is a music and podcast listening app for Android and Windows. It brings mus
 - **Customize playback:** Adjust audio quality, equalizer settings and crossfade, and follow synchronized lyrics when available.
 - **Connect your devices:** Control playback from another device and transfer your listening session between devices.
 - **Listen together:** Join shared listening sessions, collaborate on playback queues and discover music through shared tastes.
-- **Create with AI:** Generate playlists from natural-language requests and explore AI-assisted music curation.
 - **Bring your playlists:** Import Spotify playlists by matching tracks to the available music catalog.
 
 Some connected and catalog features depend on service availability.
